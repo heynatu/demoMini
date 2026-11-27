@@ -1,0 +1,25 @@
+{
+  "name": "minicute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MiniCute: tô màu, quét tranh và xem nhân vật sống dậy. Web công khai, miễn phí, xử lý ngay trên thiết bị.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/check-secrets.mjs && vite build",
+    "preview": "vite build && vite preview --port 4173",
+    "check": "node scripts/check-secrets.mjs"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "vite": "^8.4.0"
+  }
+}
